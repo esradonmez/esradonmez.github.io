@@ -50,7 +50,7 @@ I am a final-year PhD Candidate at the IMS, University of Stuttgart, advised by 
 Over the past year, I've been a visiting researcher at [MilaNLP](https://milanlproc.github.io/#about), advised by [Dirk Hovy](https://www.dirkhovy.com/), and at the [University of Edinburgh](https://informatics.ed.ac.uk/ilcc) and [Heriot-Watt University](https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/research/computer-science/interaction-lab), working with [Björn Ross](https://sweb.inf.ed.ac.uk/bross3/) and [Gavin Abercrombie](https://gavinabercrombie.github.io/). During these stays, I've been investigating `pluralistic AI alignment`, with the goal of developing language technologies that represent diverse human perspectives and can dynamically adapt to new and/or minority perspectives.
 
 <div class="job-market">
-  <p><strong>I am on the academic job market</strong>, looking for postdoc and junior faculty positions. If you think I could be a good fit for your group or department, please get in touch!</p>
+  <p><strong>I am on the academic job market</strong>, looking for postdoc positions. If you think I could be a good fit for your group or department, please get in touch!</p>
 </div>
 
 ## your contribution is appreciated

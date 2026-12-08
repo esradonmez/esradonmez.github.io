@@ -3,6 +3,11 @@
 # Every field except `title`/`name` is optional -- omit what does not apply.
 
 events_organized:
+  - title: "NLPerspectives: Workshop on Perspectivist Approaches to NLP"
+    role: Co-organizer
+    venue: Workshop co-located with EMNLP, Mexico
+    year: 2027
+
   - title: "Finding Your Path: Honest Conversations on Early Career Paths in NLP"
     url: https://2026.emnlp.org/program/bof/#finding-your-path-honest-conversations-on-early-career-paths-in-nlp
     role: Co-organizer
@@ -50,6 +55,12 @@ reviewing:
         abbr: KONVENS
         years: "2026"
 
+  - category: Journal
+    venues:
+      - name: "Computational Linguistics, Special Issue on the Ethics of NLP and CL"
+        abbr: CL
+        years: "2026"
+
   - category: Workshop
     venues:
       - name: EACL Student Research Workshop
@@ -88,6 +99,21 @@ awards:
 # Thesis and student project supervision. `paper` links to an entry on the
 # publications page (use the BibTeX key as the anchor) or to an external URL.
 supervision:
+  - students: Pascal Miliczek
+    type: MSc thesis
+    title: Selective Control of Multi-Component Sycophancy via Dense and Sparse Activation Interventions
+    year: ongoing
+
+  - students: Katharina Engel
+    type: MSc thesis
+    title: A Mechanistic Study of Political Pluralism in Base and Post-Trained LLMs
+    year: ongoing
+
+  - students: Gayane Ghazaryan
+    type: MSc thesis
+    title: Mining Schwartz Values from LLM Alignment Data
+    year: ongoing
+
   - students: David Tsoi
     type: MSc thesis
     title: Predicting Objective Conflict and Covering Trade-offs in Steerable Pluralistic Alignment

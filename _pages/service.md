@@ -2,7 +2,7 @@
 layout: page
 permalink: /service/
 title: Service
-description: Events organized, reviewing, awards & grants, and supervision.
+description: Workshops and events, reviewing, awards & grants, and supervision.
 nav: true
 nav_order: 2
 ---
@@ -73,7 +73,7 @@ nav_order: 2
 {% if events and events.size > 0 %}
 
 <div class="service-section">
-  <h3>Events Organized</h3>
+  <h3>Workshops and Events</h3>
   <ul class="service-list">
     {% for event in events %}
       <li>
